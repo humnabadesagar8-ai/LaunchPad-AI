@@ -1,0 +1,13 @@
+fastapi==0.115.6
+uvicorn[standard]==0.34.0
+pydantic==2.10.4
+pydantic-settings==2.7.1
+httpx==0.28.1
+duckduckgo-search==7.2.1
+python-dotenv==1.0.1
+
+# Optional model-backed agent stack:
+# CrewAI/LangChain versions compatible with Python 3.14 were unavailable in
+# this environment. The backend still runs a production-safe deterministic
+# Researcher + Strategist workflow, and agents.py will use CrewAI automatically
+# if you install a compatible stack in a Python 3.10-3.12 environment.
